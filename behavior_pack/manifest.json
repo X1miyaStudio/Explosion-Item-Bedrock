@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§6Explosion Item v2 §7(BP) §8| X1miyaStudio",
+    "description": "Every dropped item arms a warning fuse and detonates with value- and stack-scaled power + Safe World toggle. Original by Senior_Mixsily, Bedrock port by X1miyaStudio.",
+    "uuid": "6f1b3e50-8c4a-4d12-9b20-40a4c4d00001",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "6f1b3e50-8c4a-4d12-9b20-40a4c4d00002",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "6f1b3e50-8c4a-4d12-9b20-40a4c4d00003",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "6f1b3e50-8c4a-4d12-9b20-40a4c4d00004",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}
