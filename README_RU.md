@@ -11,12 +11,6 @@
 
 > **Авторство:** оригинальный автор — **Senior_Mixsily** (`Author`); порт на Bedrock Edition и поддержка — **X1miyaStudio** (`Maintainer`).
 
-[![RealisticNode — Скидка 10% по промокоду X1MIYA](https://x1miyastudio.github.io/assets/partners/realisticnode_837x80.png)](https://realisticnode.com/x1miya)
-
-*Партнёр по хостингу (партнёрская ссылка / Affiliate): получи **скидку 10%** на сервер Minecraft в **[RealisticNode](https://realisticnode.com/x1miya)** — перейди по ссылке и введи промокод **X1MIYA**!*
-
----
-
 ## Возможности
 
 - **Масштабирование по ценности и стаку:** от небольших хлопков за хлам до мощных взрывов с молниями за алмазы, незерит и звёзды Незера.
